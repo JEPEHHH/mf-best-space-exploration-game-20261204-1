@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hull Drift — space exploration</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05070d; color: #eef1f5; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #stage { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #sidebar { position: fixed; left: 0; top: 0; bottom: 0; width: 280px; padding: 16px; box-sizing: border-box; background: linear-gradient(180deg, #0c1020 0%, #0a0e18 100%); border-right: 1px solid #1b2238; overflow: auto; }
+  #stageWrap { position: fixed; left: 280px; right: 0; top: 0; bottom: 0; }
+  #log { position: fixed; right: 0; top: 0; bottom: 0; width: 280px; padding: 16px; box-sizing: border-box; background: #0a0e18; border-left: 1px solid #1b2238; overflow: auto; }
+  h1 { font-size: 16px; margin: 0 0 12px; letter-spacing: 0.5px; }
+  .field { font-size: 12px; margin: 0; line-height: 1.5; }
+  .field b { color: #9fb4e8; }
+  .panel { border: 1px solid #202844; border-radius: 8px; padding: 10px; margin-bottom: 10px; background: #0d1220; }
+  .panel h2 { font-size: 12px; margin: 0 0 8px; color: #9fb4e8; text-transform: uppercase; letter-spacing: 1px; }
+  .row { display: flex; justify-content: space-between; font-size: 12px; padding: 2px 0; border-bottom: 1px solid #151c30; }
+  .row:last-child { border-bottom: 0; }
+  .btn { display: block; width: 100%; padding: 8px; margin-top: 8px; background: #1b2238; border: 1px solid #2c3760; border-radius: 6px; color: #eef1f5; font-size: 12px; cursor: pointer; }
+  .btn:hover { background: #26315a; }
+  .btn.primary { background: #2f4b8a; border-color: #3f63a8; }
+  .btn.primary:hover { background: #3a5c9f; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #hint { position: absolute; left: 290px; right: 280px; bottom: 12px; font-size: 12px; color: #6b7a9e; text-align: center; }
+</style>
+</head>
+<body>
+<div id="stageWrap">
+  <canvas id="stage" aria-label="Hull Drift: fly to planets and sites, scan for resources and findings"></canvas>
+  <div id="hint">A / D or Left / Right turn · W thrust · S brake · Space land or launch · P pause</div>
+  <div id="status" role="status" aria-live="polite"></div>
+</div>
+<aside id="sidebar" aria-label="Ship and resources">
+  <h1>Hull Drift</h1>
+  <div class="panel">
+    <div class="row"><span>Fuel</span><b id="fuel">1000</b></div>
+    <div class="row"><span>Score</span><b id="score">0</b></div>
+    <div class="row"><span>Veils mapped</span><b id="mapped">0</b></div>
+    <div class="row"><span>Place</span><b id="place">—</b></div>
+  </div>
+  <div class="panel">
+    <h2>Current target</h2>
+    <div class="field" id="targetField"><b>None</b> — sail to a planet or site.</div>
+  </div>
+  <button class="btn" id="helpBtn" type="button">Read the briefing</button>
+</aside>
+<aside id="log" aria-label="Discovery log">
+  <h1>Log of what was found</h1>
+  <div id="logList"></div>
+</aside>
+<section id="helpPanel" hidden>
+  <div id="helpText"></div>
+  <button class="btn primary" id="helpClose" type="button">Back to the map</button>
+</section>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

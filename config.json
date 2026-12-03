@@ -1,0 +1,17 @@
+{
+  "screenshot_path": "/output",
+  "game_path": "/output/game",
+  "screenshot_memory": 16384,
+  "image_height": 1024,
+  "image_width": 1024,
+  "image_memory": 512,
+  "text_max_bytes": 16384,
+  "input_max_bytes": 500000,
+  "shared_memory": 500000,
+  "upload_url_max_bytes": 50000,
+  "game_max_file_size": 4139,
+  "game_max_files": 20665,
+  "game_max_bytes": 120000000,
+  "main_entry": "main.py",
+  "required_paths": ["/output/game"]
+}

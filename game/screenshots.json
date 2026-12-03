@@ -1,0 +1,18 @@
+{
+  "title": "Hull Drift",
+  "subtitle": "A small space exploration game about sailing from star to star, scanning planets and old sites for resources, and landing where the story is worth a score.",
+  "screenshots": {
+    "start": "A quiet starfield with the scout ship at the centre; the title above and the help button on the left.",
+    "play": "The scout ship thrusting between a bright star and two distant targets; particles trailing the thruster and a scan ring already drawn once.",
+    "end": "A landing finished — the ship docked at a rich planet, the score tallied, the same starfield softly behind it."
+  },
+  "help": {
+    "overview": "You fly a small scout through a sector of stars, planets, asteroid belts, and old sites. Fly to something interesting, scan it, and land to add its findings to your score and to your map. Refuel at a star or by docking at any scanned body.",
+    "controls": "A / D or Left / Right turn the scout. W thrusts forward. S brakes. Space or click lands at the nearest unscanned target in range, or launches again if you are docked. P pauses.",
+    "scan": "Press Space while flying to ping a scan ring around the scout. Anything inside gets marked as scanned and added to your mapped count. Only scanned targets can be landed on for full credits.",
+    "fuel": "Thrust and brake burn fuel slowly; scanning costs a little too. Run out of fuel and you drift back to the starfield to restart. Refuel at a star or by docking at a scanned body.",
+    "score": "Each landing adds the target's credits to your score. The higher the target's credits, the more the landing is worth. Your best score is kept locally so you can try again.",
+    "map": "The left panel shows the sector. Planets, belts, and sites are named and have a credit worth once scanned. A star is shown as a small bright dot; it refills your tanks but yields no discoveries.",
+    "end": "When fuel runs out or you fly too far, the session ends. Your score is tallied and your best score is updated. You can restart anytime."
+  }
+}
